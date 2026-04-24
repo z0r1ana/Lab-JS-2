@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab JS 2</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            color: black;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 8px;
+            background: #667eea;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #5a67d8;
+        }
+
+        #result {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        #elid {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(45deg, #00c6ff, #0072ff);
+            border-radius: 10px;
+            transition: 0.5s;
+            margin: 20px 0;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- ЗАВДАННЯ 3 -->
+    <div class="card">
+        <h2> Пошук округу</h2>
+        <input id="countyInput" placeholder="Baldwin County, Alabama">
+        <button id="btn">Знайти код</button>
+        <div id="result"></div>
+    </div>
+
+    <!-- ЗАВДАННЯ 4 -->
+    <div class="card">
+        <h2> Форма</h2>
+        <form id="myForm">
+            <input id="first_name" placeholder="Ім'я">
+            <input id="last_name" placeholder="Прізвище">
+            <input id="email" placeholder="Email">
+            <button type="submit">Відправити</button>
+        </form>
+    </div>
+
+    <!-- ЗАВДАННЯ 5 -->
+    <div class="card">
+        <h2> Анімація</h2>
+        <div id="elid"></div>
+        <div class="buttons">
+            <button id="left">⬅ Вліво</button>
+            <button id="right">Вправо ➡</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

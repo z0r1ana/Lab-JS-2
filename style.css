@@ -1,0 +1,12 @@
+#elid {
+    width: 100px;
+    height: 100px;
+    background: blue;
+    position: relative;
+    left: 0;
+    transition: left 0.3s;
+}
+
+input {
+    margin: 5px;
+}
